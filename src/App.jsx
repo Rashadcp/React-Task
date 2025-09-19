@@ -1,5 +1,7 @@
 
-import Header from "./compinators/Header"
+import Theme from "./compinators/Theme"
+import Fetch from "./compinators/Fetch"
+import TodoApp from "./compinators/TodoApp"
 
 
 
@@ -8,7 +10,11 @@ import Header from "./compinators/Header"
 function App(){
   return <div>
   
-  <Header/>
+  
+  <Fetch/>
+  <TodoApp/>
+  
+<Theme data={accordionData} />
   
    
   </div>
